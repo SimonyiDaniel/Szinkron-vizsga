@@ -1,0 +1,13 @@
+A villanyautok.txt szöveges állomány különböző elektromos autók műszaki adatait tartalmazza. A fájl minden sora a következő adatokat őrzi: modell neve, gyártó, megjelenés éve, hatótáv (km), valamint energiafogyasztás (kWh/100km). Az adatokat pontosvessző választja el egymástól. Példa az állományból: Model 3;Tesla;2017;491;14,4 
+
+Feladatok:
+Osztály létrehozása: Hozzon létre egy Autok nevű osztályt az adatok tárolására! Az osztálynak legyen egy konstruktora az adatok beállításához és egy Kiir() metódusa, amely az adatokat az alábbi formában adja vissza: [Gyártó] Modell (Év) - Hatótáv: XXX km.
+
+Adatok beolvasása: Olvassa be a villanyautok.txt állományt egy dinamikus listába, ügyelve az UTF-8 kódolásra! Írja ki a képernyőre, hány autó adatait sikerült betölteni.
+
+Keresés: Kérjen be a felhasználótól egy modellnevet! Ha a megadott szöveg szerepel bármelyik modell nevében, írja ki az autó összes adatát. Találat hiányában jelenítse meg a "Nincs ilyen modell a rendszerben" üzenetet.
+Maximumkeresés: Keresse meg és írja ki a legnagyobb hatótávolságú autó minden adatát!
+
+Statisztika: Készítsen összesítést gyártók szerint! Határozza meg, hogy gyártónként hány modell szerepel a listában, és ezek közül hány darab "új generációs" (azaz 2020-ban vagy azután megjelent) modell található. Az eredményeket táblázatos formában jelenítse meg!
+
+Markdown riport: Készítsen egy hatotekony.md fájlt (UTF-8), amelybe a 15,0 kWh/100km alatti fogyasztású autókat menti el az alábbi táblázat-formátumban: Fejléc: | Modell | Gyártó | Fogyasztás | Igazítás: | :--- | :---: | :---: |

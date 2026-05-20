@@ -1,0 +1,17 @@
+A villanyautok.txt szöveges állomány különböző elektromos autók műszaki adatait tartalmazza. A fájl minden sora a következő adatokat őrzi: modell neve, gyártó, megjelenés éve, hatótáv (km), valamint energiafogyasztás (kWh/100km). Az adatokat pontosvessző választja el egymástól.
+(Példa az állományból: Model 3;Tesla;2017;491;14,4)
+
+Feladatok:
+
+Osztály létrehozása: Hozzon létre egy Jarmu nevű osztályt az adatok tárolására! Az osztálynak legyen egy konstruktora az adatok beállításához és egy Bemutat() metódusa, amely az adatokat az alábbi formában adja vissza:
+[Gyártó] Modell - Megjelenés: Év, Fogyasztás: XX,X kWh/100km.
+
+Adatok beolvasása: Olvassa be a villanyautok.txt állományt egy dinamikus listába, ügyelve az UTF-8 kódolásra! Írja ki a képernyőre, hány autó adatait sikerült betölteni a listába.
+
+Minimumkeresés (Legrégebbi modell): Keresse meg és írja ki a fájlban szereplő legrégebben megjelent autó minden adatát (a Bemutat() metódus segítségével)! Ha több ilyen is van, elég az egyiket megjeleníteni.
+
+Szűrés felhasználói adat alapján: Kérjen be a felhasználótól egy minimum hatótáv értéket (pl. 400)! Listázza ki a képernyőre azokat a modelleket (Gyártó és Modellnév), amelyek képesek legalább ekkora távolságot megtenni egy töltéssel. Ha nincs ilyen autó, jelenítse meg a "Nincs a feltételnek megfelelő autó a listában." üzenetet.
+
+Évjárat statisztika: Készítsen statisztikát arról, hogy az egyes megjelenési években (pl. 2017, 2020, 2021) hány darab új modell került a piacra a fájl adatai alapján! Csak azokat az éveket írja ki, ahol legalább 1 modell megjelent.
+
+Fájlba írás (CSV): Válogassa ki azokat az autókat, amelyek hatótávja meghaladja a 450 km-t! Ezeknek az autóknak a Gyártóját, Modellnevét és Hatótávját írja ki egy hosszutav.csv nevű fájlba (UTF-8 kódolással), pontosvesszővel elválasztva. A fájlnak legyen egy fejlécsora is: Gyarto;Modell;Hatotav_km.
